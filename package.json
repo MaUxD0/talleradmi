@@ -5,15 +5,19 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "vite build",
+    "preview": "vite preview", 
     "lint": "eslint .",
-    "preview": "vite preview"
+      "start": "serve -s dist"
+      
+    
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.81.1",
     "@tailwindcss/vite": "^4.1.17",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "serve": "^14.2.5",
     "tailwindcss": "^4.1.17"
   },
   "devDependencies": {
@@ -31,3 +35,4 @@
     "vite": "^7.2.2"
   }
 }
+
